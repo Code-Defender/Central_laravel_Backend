@@ -114,7 +114,7 @@ tests/
 
 ## Security
 
-- Never commit `.env`, keys, certificates, credentials or private documents. `.gitignore` covers them.
+
 - From M2, `APP_KEY` and the compliance keys must match the existing application, because
   they decrypt stored data. They are supplied out of band, never through Git.
 - Production runs with `APP_DEBUG=false`.
